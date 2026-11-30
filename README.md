@@ -9,7 +9,7 @@
 Ich entwickle unter **DGKN@Labs** eigene Werkzeuge, digitale Experimente und interaktive Lernwelten.  
 Mich interessiert, wie Technik funktioniert — und was sich daraus bauen lässt.
 
-[**Projekte**](#projekte) &nbsp; / &nbsp; [**Tech-Stack**](#tech-stack) &nbsp; / &nbsp; [**Instagram**](https://www.instagram.com/dgkn_labs/)
+[**Projekte**](https://github.com/dogenc?tab=repositories) &nbsp; / &nbsp; [**Tech-Stack**](#tech-stack) &nbsp; / &nbsp; [**Instagram**](https://www.instagram.com/dgkn_labs/)
 
 </div>
 
@@ -43,80 +43,6 @@ Mich interessiert, wie Technik funktioniert — und was sich daraus bauen lässt
 </div>
 
 <br />
-
-## Projekte
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/dogenc/ASTRA"><img src="https://raw.githubusercontent.com/dogenc/ASTRA/main/docs/gallery/01-sonnensystem.webp" width="100%" alt="ASTRA – echte App-Ansicht des Sonnensystems mit Planeten und Umlaufbahnen" /></a>
-<p><a href="https://github.com/dogenc/ASTRA"><b>ASTRA · Weltraum-Atlas</b></a><br /><sub>Das Universum interaktiv verstehen: 11 Himmelskörper in 3D, 5.080 Sterne, 88 Sternbilder und vier animierte Phänomene.</sub></p>
-<p><sub>Atlas 05 · Deutsch · Browser, Windows &amp; macOS · Offline nutzbar · <a href="https://github.com/dogenc/ASTRA/releases/latest">Downloads</a></sub><br /><sub>Planetentexturen: Solar System Scope · CC BY 4.0</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/SENTINEL-F"><img src="./assets/projects/sentinel-f.jpg" width="100%" alt="SENTINEL-F – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/SENTINEL-F"><b>SENTINEL-F</b></a><br /><sub>Dateien forensisch prüfen und Berichte erstellen.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/gguf-studio"><img src="./assets/projects/gguf-studio.jpg" width="100%" alt="GGUF Studio – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/gguf-studio"><b>GGUF Studio</b></a><br /><sub>Lokale KI-Modelle, Tensoren und Quantisierung erkunden.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/dgknCryptoSuite"><img src="./assets/projects/cryptosuite.jpg" width="100%" alt="Crypto Suite – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/dgknCryptoSuite"><b>Crypto Suite</b></a><br /><sub>Dateien und Container verschlüsseln – mit Terminal-Oberfläche.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/DGKN-Labs-Inspector"><img src="./assets/projects/inspector.jpg" width="100%" alt="Inspector – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/DGKN-Labs-Inspector"><b>Inspector</b></a><br /><sub>Wer hat ein Programm signiert – und wohin funkt es?</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/windows-system-utility"><img src="./assets/projects/system-utility.jpg" width="100%" alt="System Utility – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/windows-system-utility"><b>System Utility</b></a><br /><sub>Windows aufräumen, Entwicklerpfade finden.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/CORPUS-Anatomieatlas"><img src="./assets/projects/corpus.jpg" width="100%" alt="CORPUS – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/CORPUS-Anatomieatlas"><b>CORPUS</b></a><br /><sub>Der menschliche Körper in 3D.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/CELLULA"><img src="./assets/projects/cellula.jpg" width="100%" alt="CELLULA – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/CELLULA"><b>CELLULA</b></a><br /><sub>Zellen und Moleküle interaktiv verstehen.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/TERRA"><img src="./assets/projects/terra.jpg" width="100%" alt="TERRA – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/TERRA"><b>TERRA</b></a><br /><sub>Erdschichten und Plattentektonik in 3D.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/ELEMENTA"><img src="./assets/projects/elementa.jpg" width="100%" alt="ELEMENTA – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/ELEMENTA"><b>ELEMENTA</b></a><br /><sub>Alle 118 Elemente, Orbitale und Moleküle in 3D.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/3D-Globe-HTML---Test-01"><img src="./assets/projects/globe.jpg" width="100%" alt="3D Globe – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/3D-Globe-HTML---Test-01"><b>3D Globe</b></a><br /><sub>Weltkarte im Intelligence-Terminal-Look.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/bitcoin-toolbox"><img src="./assets/projects/bitcoin-toolbox.jpg" width="100%" alt="Bitcoin Toolbox – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/bitcoin-toolbox"><b>Bitcoin Toolbox</b></a><br /><sub>Adressen und HD-Wallets im Browser prüfen.</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/dogenc/passwordgenerator"><img src="./assets/projects/passwordgenerator.jpg" width="100%" alt="Passwortgenerator – Screenshot" /></a>
-<p><a href="https://github.com/dogenc/passwordgenerator"><b>Passwortgenerator</b></a><br /><sub>Sichere Passwörter samt Knackzeit.</sub></p>
-</td>
-</tr>
-</table>
-
-[**Alle Repositories auf GitHub →**](https://github.com/dogenc?tab=repositories)
 
 ## Tech-Stack
 
