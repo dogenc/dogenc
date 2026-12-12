@@ -93,7 +93,7 @@ Linux · Docker · Cloudflare · Git · GitHub
 
 | Du möchtest … | Hier starten |
 |---|---|
-| eine Datei auf Auffälligkeiten untersuchen | [SENTINEL-F](https://github.com/dogenc/SENTINEL-F) |
+| |
 | lokale KI-Modelle besser verstehen | [GGUF Studio](https://github.com/dogenc/gguf-studio) |
 | Körper, Zellen, Erde, Chemie oder das All in 3D erkunden | [CORPUS](https://github.com/dogenc/CORPUS-Anatomieatlas) · [CELLULA](https://github.com/dogenc/CELLULA) · [TERRA](https://github.com/dogenc/TERRA) · [ELEMENTA](https://github.com/dogenc/ELEMENTA) · [ASTRA](https://github.com/dogenc/ASTRA) |
 | Windows-Programme und Verbindungen prüfen | [Inspector](https://github.com/dogenc/DGKN-Labs-Inspector) |
