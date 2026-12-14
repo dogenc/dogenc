@@ -19,6 +19,14 @@ Mich interessiert, wie Technik funktioniert — und was sich daraus bauen lässt
 
 <br />
 
+## Im Fokus · SENTINEL-F
+
+<a href="https://github.com/dogenc/SENTINEL-F"><img src="https://raw.githubusercontent.com/dogenc/SENTINEL-F/main/docs/brand/wordmark.svg" width="100%" alt="SENTINEL-F · Digitale Forensik für Windows" /></a>
+
+Mit **SENTINEL-F** untersuche ich verdächtige Dateien unter Windows, ohne sie auszuführen. Im **Evidence Graph** sehe ich, welcher Befund aus welcher Quelle stammt. In der Fallübersicht erkenne ich, welche Dateien dieselbe Domain oder URL enthalten.
+
+[**Zum Projekt**](https://github.com/dogenc/SENTINEL-F) · [Screenshots](https://github.com/dogenc/SENTINEL-F/blob/main/README.de.md#screenshots) · [Windows-Download](https://github.com/dogenc/SENTINEL-F/releases/latest)
+
 ## Coding-Aktivität
 
 <img src="./assets/activity.svg" width="100%" alt="Coding-Aktivität der letzten 12 Monate aus öffentlichen und privaten Repositories – wird automatisch aktualisiert." />
@@ -93,7 +101,7 @@ Linux · Docker · Cloudflare · Git · GitHub
 
 | Du möchtest … | Hier starten |
 |---|---|
-| |
+| verdächtige Dateien untersuchen und Befunde vergleichen | [SENTINEL-F](https://github.com/dogenc/SENTINEL-F) |
 | lokale KI-Modelle besser verstehen | [GGUF Studio](https://github.com/dogenc/gguf-studio) |
 | Körper, Zellen, Erde, Chemie oder das All in 3D erkunden | [CORPUS](https://github.com/dogenc/CORPUS-Anatomieatlas) · [CELLULA](https://github.com/dogenc/CELLULA) · [TERRA](https://github.com/dogenc/TERRA) · [ELEMENTA](https://github.com/dogenc/ELEMENTA) · [ASTRA](https://github.com/dogenc/ASTRA) |
 | Windows-Programme und Verbindungen prüfen | [Inspector](https://github.com/dogenc/DGKN-Labs-Inspector) |
