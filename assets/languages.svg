@@ -4,7 +4,7 @@
 <g font-family="monospace">
 <text x="99" y="31" fill="#76879b" font-size="13">dogenc@labs ~ /languages</text>
 <text x="36" y="96" fill="#d9b66d" font-size="22">$ du --languages ~/repos</text>
-<text x="1164" y="96" fill="#76879b" font-size="18" text-anchor="end">49 Repositories · Stand 17.12.2026</text>
+<text x="1164" y="96" fill="#76879b" font-size="18" text-anchor="end">49 Repositories · Stand 18.12.2026</text>
 <clipPath id="bar"><rect x="36" y="128" width="1128" height="26" rx="13"/></clipPath>
 <rect x="36" y="128" width="1128" height="26" rx="13" fill="#161d27"/>
 <g clip-path="url(#bar)"><rect x="36.0" y="128" width="319.6" height="26" fill="#dea584"><title>Rust: 28.6 %</title></rect><rect x="358.6" y="128" width="217.0" height="26" fill="#f1e05a"><title>JavaScript: 19.5 %</title></rect><rect x="578.6" y="128" width="203.9" height="26" fill="#3572A5"><title>Python: 18.3 %</title></rect><rect x="785.4" y="128" width="157.4" height="26" fill="#89e051"><title>Shell: 14.2 %</title></rect><rect x="945.9" y="128" width="96.4" height="26" fill="#3178c6"><title>TypeScript: 8.8 %</title></rect><rect x="1045.3" y="128" width="31.9" height="26" fill="#e34c26"><title>HTML: 3.1 %</title></rect><rect x="1080.2" y="128" width="22.9" height="26" fill="#663399"><title>CSS: 2.3 %</title></rect><rect x="1106.2" y="128" width="19.8" height="26" fill="#f34b7d"><title>C++: 2.0 %</title></rect><rect x="1129.0" y="128" width="32.0" height="26" fill="#3d4a5c"><title>Sonstige: 3.1 %</title></rect></g>
