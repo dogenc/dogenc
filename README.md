@@ -101,12 +101,12 @@ Linux · Docker · Cloudflare · Git · GitHub
 
 | Du möchtest … | Hier starten |
 |---|---|
-| verdächtige Dateien untersuchen und Befunde vergleichen | [SENTINEL-F](https://github.com/dogenc/SENTINEL-F) |
-| mit lokalen Ollama-Modellen im Terminal Code bearbeiten und testen | [dgkn Code](https://github.com/dogenc/dgkn-code-local) |
-| lokale KI-Modelle besser verstehen | [GGUF Studio](https://github.com/dogenc/gguf-studio) |
-| Körper, Zellen, Erde, Chemie oder das All in 3D erkunden | [CORPUS](https://github.com/dogenc/CORPUS-Anatomieatlas) · [CELLULA](https://github.com/dogenc/CELLULA) · [TERRA](https://github.com/dogenc/TERRA) · [ELEMENTA](https://github.com/dogenc/ELEMENTA) · [ASTRA](https://github.com/dogenc/ASTRA) |
-| Windows-Programme und Verbindungen prüfen | [Inspector](https://github.com/dogenc/DGKN-Labs-Inspector) |
-| Windows aufräumen oder Entwicklerpfade finden | [System Utility](https://github.com/dogenc/windows-system-utility) |
+| verdächtige Dateien untersuchen und Befunde vergleichen | <a href="https://github.com/dogenc/SENTINEL-F"><img src="docs/readme/project-sentinel-f.svg" alt="SENTINEL-F"></a> |
+| mit lokalen Ollama-Modellen im Terminal Code bearbeiten und testen | <a href="https://github.com/dogenc/dgkn-code-local"><img src="docs/readme/project-dgkn-code-local.svg" alt="dgkn Code"></a> |
+| lokale KI-Modelle besser verstehen | <a href="https://github.com/dogenc/gguf-studio"><img src="docs/readme/project-gguf-studio.svg" alt="GGUF Studio"></a> |
+| Körper, Zellen, Erde, Chemie oder das All in 3D erkunden | <a href="https://github.com/dogenc/CORPUS-Anatomieatlas"><img src="docs/readme/project-corpus-anatomieatlas.svg" alt="CORPUS"></a> <a href="https://github.com/dogenc/CELLULA"><img src="docs/readme/project-cellula.svg" alt="CELLULA"></a> <a href="https://github.com/dogenc/TERRA"><img src="docs/readme/project-terra.svg" alt="TERRA"></a> <a href="https://github.com/dogenc/ELEMENTA"><img src="docs/readme/project-elementa.svg" alt="ELEMENTA"></a> <a href="https://github.com/dogenc/ASTRA"><img src="docs/readme/project-astra.svg" alt="ASTRA"></a> |
+| Windows-Programme und Verbindungen prüfen | <a href="https://github.com/dogenc/DGKN-Labs-Inspector"><img src="docs/readme/project-dgkn-labs-inspector.svg" alt="Inspector"></a> |
+| Windows aufräumen oder Entwicklerpfade finden | <a href="https://github.com/dogenc/windows-system-utility"><img src="docs/readme/project-windows-system-utility.svg" alt="System Utility"></a> |
 
 ## Woran ich gern arbeite
 
