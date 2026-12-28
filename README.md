@@ -27,6 +27,14 @@ Mit **SENTINEL-F** untersuche ich verdächtige Dateien unter Windows, ohne sie a
 
 [**Zum Projekt**](https://github.com/dogenc/SENTINEL-F) · [Screenshots](https://github.com/dogenc/SENTINEL-F/blob/main/README.de.md#screenshots) · [Windows-Download](https://github.com/dogenc/SENTINEL-F/releases/latest)
 
+## Lokale KI · dgkn Code Local
+
+<a href="https://github.com/dogenc/dgkn-code-local"><img src="https://raw.githubusercontent.com/dogenc/dgkn-code-local/main/docs/readme/cover.png?v=1.3.0" width="640" alt="dgkn Code Local · Coding-Agent für Ollama im Terminal mit neonfarbenem Pferdekopf" /></a>
+
+Mit **dgkn Code Local** arbeite ich direkt im Terminal mit lokalen Ollama-Modellen. Ich kann eine Änderung planen, den Code bearbeiten und Tests ausführen lassen. Im Dashboard sehe ich dabei, wie viel RAM und Grafikspeicher belegt sind und wie viel Platz im Kontext des Modells bleibt.
+
+[**Zum Projekt**](https://github.com/dogenc/dgkn-code-local) · [Dashboard ansehen](https://github.com/dogenc/dgkn-code-local#dashboard-im-vergleich) · [Installation](https://github.com/dogenc/dgkn-code-local#installation)
+
 ## Coding-Aktivität
 
 <img src="./assets/activity.svg" width="100%" alt="Coding-Aktivität der letzten 12 Monate aus öffentlichen und privaten Repositories – wird automatisch aktualisiert." />
