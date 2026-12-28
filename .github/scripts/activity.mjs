@@ -21,6 +21,7 @@ async function fetchWeeks() {
   if (!token) throw new Error("ACTIVITY_TOKEN fehlt – ohne eigenen Token fehlen private Beiträge.");
   const query = `query($login: String!) {
     user(login: $login) {
+      databaseId
       contributionsCollection {
         contributionCalendar {
           weeks { contributionDays { date weekday contributionCount contributionLevel } }
@@ -35,6 +36,7 @@ async function fetchWeeks() {
   });
   const json = await res.json();
   if (!res.ok || json.errors) throw new Error(`GitHub API: ${res.status} ${JSON.stringify(json.errors || json)}`);
+  accountId = json.data.user.databaseId;
   return json.data.user.contributionsCollection.contributionCalendar.weeks.map((w) =>
     w.contributionDays.map((d) => ({
       date: d.date,
@@ -173,6 +175,11 @@ function applyExtra(weeks) {
   return weeks;
 }
 
+let accountId;
 const weeks = demo ? demoWeeks() : applyExtra(await fetchWeeks());
+if (process.env.KOI_CALENDAR && !demo) {
+  const days = weeks.flat().map(({ date, count }) => ({ date, contribution_count: count }));
+  writeFileSync(process.env.KOI_CALENDAR, JSON.stringify({ account_id: accountId, days }));
+}
 writeFileSync(out, render(weeks));
 console.log(`${out} geschrieben (${weeks.flat().length} Tage).`);

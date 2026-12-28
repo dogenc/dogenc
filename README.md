@@ -51,10 +51,10 @@ Mit **dgkn Code Local** arbeite ich direkt im Terminal mit lokalen Ollama-Modell
 
 <div align="center">
 
-<img src="./koi/koi.gif" width="256" alt="Mein Code-Koi: ein goldener Pixel-Koi, der jede Nacht aus meiner öffentlichen GitHub-Aktivität neu gezeichnet wird." />
-<img src="./assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und heutiges Schwimmverhalten – jede Nacht aktualisiert." />
+<img src="./koi/koi.gif" width="256" alt="Mein Code-Koi: ein goldener Pixel-Koi, dessen Farben die Sprachanteile oben zeigen." />
+<img src="./assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und heutiges Schwimmverhalten – alle drei Stunden aktualisiert." />
 
-<sub>Sprachen färben ihn, Beiträge lassen ihn wachsen, der letzte Tag bestimmt, wie er schwimmt.<br />Jede Nacht neu gezeichnet mit <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
+<sub>Der Koi verwendet dieselben Daten wie die Grafiken oben, inklusive privater Projekte. Seine Größe zeigt die Beiträge der letzten zwölf Monate, seine Farben die Sprachanteile nach Codegröße. Die Flossen zeigen Serien in Wochen, die Heatmap zählt Tage.<br />Alle drei Stunden neu gezeichnet mit <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
 
 </div>
 

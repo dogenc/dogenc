@@ -2,7 +2,7 @@
 // Liest den Schnappschuss, den git-koi im Workflow sammelt, und rechnet mit denselben
 // Regeln wie git-koi (v1.0.2) nach, wofür Größe, Farben und Zeichnung stehen.
 //
-//   KOI_CAPTION="cruise for 2026-11-07, gold body" node .github/scripts/koi-legend.mjs snapshot.json assets/koi-legend.svg
+//   KOI_CAPTION="cruise for 2026-11-07, gold body" node .github/scripts/koi-legend.mjs snapshot.json assets/koi-legend.svg palette.json
 
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -10,9 +10,6 @@ const [snapshotPath, outPath = "assets/koi-legend.svg"] = process.argv.slice(2);
 if (!snapshotPath) throw new Error("Pfad zum git-koi-Schnappschuss fehlt.");
 const snap = JSON.parse(readFileSync(snapshotPath, "utf8"));
 const caption = process.env.KOI_CAPTION || "";
-// "all": Schnappschuss mit privaten Repositories und Beiträgen (koi-snapshot.mjs), sonst nur öffentlich.
-const allData = process.env.KOI_SCOPE === "all";
-
 // ---------------------------------------------------------------- Werte wie in git-koi
 const FULL_COLOR = 500, YOUNG_SHAPE = 1_500, ADULT = 12_750, MAX_GROWTH = 100_000;
 const days = [...(snap.contribution_history?.days || [])].sort((a, b) => a.date.localeCompare(b.date));
@@ -27,18 +24,9 @@ const stage =
   total >= FULL_COLOR ? { name: "Heranwachsend", note: "Kopf und Flossen formen sich", next: YOUNG_SHAPE } :
   { name: "Jungfisch", note: "Farben noch blass", next: FULL_COLOR };
 
-// Sprachen: Hauptsprache öffentlicher, nicht geforkter Repositories (jedes Repo zählt einmal).
-const repos = new Map();
-for (const r of snap.repositories || []) repos.set(r.repository_id, r);
-const langCounts = {};
-for (const r of repos.values()) {
-  if (r.visibility !== "public" || r.is_fork || !r.primary_language) continue;
-  langCounts[r.primary_language] = (langCounts[r.primary_language] || 0) + 1;
-}
-const langTotal = Object.values(langCounts).reduce((a, b) => a + b, 0) || 1;
-const languages = Object.entries(langCounts)
-  .map(([name, n]) => ({ name, share: n / langTotal, color: snap.language_colors?.[name] || "#76879b" }))
-  .sort((a, b) => b.share - a.share || a.name.localeCompare(b.name));
+// Use exact percentages from the language chart, before render quantization.
+const languages = JSON.parse(readFileSync(process.argv[4], "utf8"));
+const languagePct = (l) => l.pct.toFixed(1) + " %";
 
 // Wochen-Serien (Montag–Sonntag, ein aktiver Tag genügt), wie git-koi sie bildet.
 const isoMonday = (iso) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
@@ -99,7 +87,7 @@ const note = (y, t) => `<text x="${XV}" y="${y}" ${sans} font-size="16" fill="${
 // Breite grob schätzen (SVG kann im README nicht messen) und nur so viele Sprachen zeigen,
 // wie sicher in die Zeile passen; der Rest wird als "+N weitere" zusammengefasst.
 const textWidth = (s, size) => [...s].reduce((w, ch) => w + size * (/[A-ZÄÖÜ#+]/.test(ch) ? 0.68 : /[il.,'|]/.test(ch) ? 0.3 : /[ mw]/.test(ch) ? (ch === " " ? 0.3 : 0.85) : 0.56), 0);
-const entryWidth = (l) => 26 + textWidth(l.name, 21) + 8 + textWidth(pct(l.share), 21) + 34;
+const entryWidth = (l) => 26 + textWidth(l.name, 21) + 8 + textWidth(languagePct(l), 21) + 34;
 const limitX = W - 56;
 let cursor = XV, langRow = "", shownCount = 0;
 for (const l of languages) {
@@ -107,7 +95,7 @@ for (const l of languages) {
   const reserve = restAfter > 0 ? 120 : 0;
   if (cursor + entryWidth(l) - 34 > limitX - reserve) break;
   langRow += `<circle cx="${(cursor + 9).toFixed(1)}" cy="241" r="9" fill="${esc(l.color)}"/><circle cx="${(cursor + 9).toFixed(1)}" cy="241" r="9" fill="none" stroke="#fff" stroke-opacity=".25"/>` +
-    `<text x="${(cursor + 26).toFixed(1)}" y="248" ${sans} font-size="21" font-weight="600" fill="${C.text}">${esc(l.name)}<tspan fill="${C.gold}" font-weight="400" dx="8">${pct(l.share)}</tspan></text>`;
+    `<text x="${(cursor + 26).toFixed(1)}" y="248" ${sans} font-size="21" font-weight="600" fill="${C.text}">${esc(l.name)}<tspan fill="${C.gold}" font-weight="400" dx="8">${languagePct(l)}</tspan></text>`;
   cursor += entryWidth(l);
   shownCount++;
 }
@@ -119,7 +107,7 @@ const streakNow = endedOn ? (finStrength > 0 ? `zuletzt ${recentLen} Wo., verbla
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
 <title id="t">Legende zum Code-Koi</title>
-<desc id="d">Größe: ${esc(stage.name)}, ${de(total)} Beiträge, ${pct(growth)} der Maximalgröße. Farben: ${esc(languages.map((l) => `${l.name} ${pct(l.share)}`).join(", ") || "keine")}. Längste Serie ${longest} Wochen, ${esc(streakNow.replace(/\.$/, ""))}. Heute: ${esc(behaviorName)}. Stand ${dateDe}.</desc>
+<desc id="d">Größe: ${esc(stage.name)}, ${de(total)} Beiträge, ${pct(growth)} der Maximalgröße. Farben: ${esc(languages.map((l) => `${l.name} ${languagePct(l)}`).join(", ") || "keine")}. Längste Serie ${longest} Wochen, ${esc(streakNow.replace(/\.$/, ""))}. Heute: ${esc(behaviorName)}. Stand ${dateDe}.</desc>
 <defs>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".09"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".025"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.light}" stop-opacity=".9"/><stop offset=".35" stop-color="${C.gold}" stop-opacity=".35"/><stop offset=".7" stop-color="${C.gold}" stop-opacity=".12"/><stop offset="1" stop-color="${C.light}" stop-opacity=".55"/></linearGradient>
@@ -143,7 +131,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <rect x="${X0}" y="90" width="${W - X0 - 56}" height="1" fill="url(#rule)"/>
 
 ${label(140, "GRÖSSE")}
-${value(140, esc(stage.name), `<tspan ${sans} font-size="19" font-weight="400" fill="${C.gold}" dx="12">${de(total)} Beiträge${allData ? " · inkl. privater" : ""}</tspan>`)}
+${value(140, esc(stage.name), `<tspan ${sans} font-size="19" font-weight="400" fill="${C.gold}" dx="12">${de(total)} Beiträge · 12 Monate</tspan>`)}
 <rect x="${XV}" y="156" width="${BAR}" height="6" rx="3" fill="${C.track}"/>
 <rect x="${XV}" y="156" width="${(BAR * growth).toFixed(1)}" height="6" rx="3" fill="url(#bar)"/>
 <circle cx="${(XV + BAR * growth).toFixed(1)}" cy="159" r="6" fill="${C.light}"/>
@@ -151,7 +139,7 @@ ${note(188, `${pct(growth)} der Maximalgröße · ${stage.note ? esc(stage.note)
 
 ${label(248, "FARBEN")}
 ${langRow || value(248, "–")}
-${note(280, `Hauptsprachen ${allData ? "aller meiner Repos, auch privater" : "meiner öffentlichen Repos"} · Farbintensität: ${colorWord}${glimmer > 0 ? " mit Glitzer" : ""}`)}
+${note(280, `Codeanteile nach Bytes · Farbintensität: ${colorWord}${glimmer > 0 ? " mit Glitzer" : ""}`)}
 
 ${label(346, "SERIEN")}
 ${value(346, `Längste ${longest} Wo.`, `<tspan ${sans} font-size="19" font-weight="400" fill="${C.gold}" dx="12">${esc(streakNow)}</tspan>`)}

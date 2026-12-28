@@ -222,6 +222,7 @@ function renderLanguages({ languages, repoCount }) {
   if (rest > 0) top.push({ name: "Sonstige", color: "#3d4a5c", size: rest });
   const items = top.map((l) => ({ ...l, pct: (l.size / total) * 100 }));
 
+  if (process.env.KOI_PALETTE) writeFileSync(process.env.KOI_PALETTE, JSON.stringify(items));
   const width = 1200;
   const barX = 36;
   const barW = width - 72;
