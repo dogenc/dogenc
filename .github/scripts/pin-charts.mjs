@@ -1,4 +1,4 @@
-// Run after committing the charts. Pin all five URLs to that exact snapshot.
+// Run after committing the charts. Pin all four chart URLs to that exact snapshot.
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -7,7 +7,7 @@ const ref = git("rev-parse", "HEAD");
 const base = "https://raw.githubusercontent.com/dogenc/dogenc/";
 let readme = readFileSync("README.md", "utf8");
 for (const path of ["assets/activity.svg", "assets/rhythm.svg", "assets/languages.svg",
-                    "assets/koi-legend.svg", "koi/koi.gif"]) {
+                    "assets/koi-legend.svg"]) {
   git("diff", "--exit-code", "HEAD", "--", path);
   const links = [...readme.matchAll(/src="([^"]+)"/g)].map(m => m[1]).filter(url =>
     url === "./" + path || (url.startsWith(base) && url.endsWith("/" + path)));

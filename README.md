@@ -51,10 +51,10 @@ Mit **dgkn Code Local** arbeite ich direkt im Terminal mit lokalen Ollama-Modell
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/de7ae292a52043178c9b48b6789d052ffac4cb14/koi/koi.gif" width="256" alt="Mein Code-Koi: ein goldener Pixel-Koi, dessen Farben die Sprachanteile oben zeigen." />
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/de7ae292a52043178c9b48b6789d052ffac4cb14/assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und heutiges Schwimmverhalten – alle drei Stunden aktualisiert." />
+<img src="./koi/koi.gif" width="256" alt="Mein Code-Koi: ein goldener Pixel-Koi, dessen Farben die Sprachanteile oben zeigen." />
+<img src="https://raw.githubusercontent.com/dogenc/dogenc/de7ae292a52043178c9b48b6789d052ffac4cb14/assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und Kreisbewegung – alle drei Stunden aktualisiert." />
 
-<sub>Der Koi verwendet dieselben Daten wie die Grafiken oben, inklusive privater Projekte. Seine Größe zeigt die Beiträge der letzten zwölf Monate, seine Farben die Sprachanteile nach Codegröße. Die Flossen zeigen Serien in Wochen, die Heatmap zählt Tage.<br />Alle drei Stunden neu gezeichnet mit <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
+<sub>Der Koi schwimmt dauerhaft im Kreis. Er verwendet dieselben Daten wie die Grafiken oben, inklusive privater Projekte. Seine Größe zeigt die Beiträge der letzten zwölf Monate, seine Farben die Sprachanteile nach Codegröße. Die Flossen zeigen Serien in Wochen, die Heatmap zählt Tage.<br />Alle drei Stunden neu gezeichnet mit <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
 
 </div>
 

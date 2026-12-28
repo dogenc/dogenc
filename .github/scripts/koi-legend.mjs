@@ -61,7 +61,7 @@ const colorWord = vibrancy < 0.5 ? "blass" : vibrancy < 1 ? "matt" : vibrancy < 
 
 // Verhalten: direkt aus der Ausgabe von git-koi render.
 const behaviors = {
-  "cruise": ["Gleitet ruhig", "ein ganz normaler Tag"],
+  "cruise": ["Schwimmt im Kreis", "Gleichmäßige Bewegung"],
   "dart": ["Flitzt", "Meilenstein oder besonders starke Woche"],
   "surface feeding": ["Schnappt an der Oberfläche", "erster Beitrag der Woche"],
   "rest": ["Ruht", "seit 14+ Tagen kein Beitrag"],
@@ -107,7 +107,7 @@ const streakNow = endedOn ? (finStrength > 0 ? `zuletzt ${recentLen} Wo., verbla
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
 <title id="t">Legende zum Code-Koi</title>
-<desc id="d">Größe: ${esc(stage.name)}, ${de(total)} Beiträge, ${pct(growth)} der Maximalgröße. Farben: ${esc(languages.map((l) => `${l.name} ${languagePct(l)}`).join(", ") || "keine")}. Längste Serie ${longest} Wochen, ${esc(streakNow.replace(/\.$/, ""))}. Heute: ${esc(behaviorName)}. Stand ${dateDe}.</desc>
+<desc id="d">Größe: ${esc(stage.name)}, ${de(total)} Beiträge, ${pct(growth)} der Maximalgröße. Farben: ${esc(languages.map((l) => `${l.name} ${languagePct(l)}`).join(", ") || "keine")}. Längste Serie ${longest} Wochen, ${esc(streakNow.replace(/\.$/, ""))}. Schwimmbahn: ${esc(behaviorName)}. Stand ${dateDe}.</desc>
 <defs>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".09"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".025"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.light}" stop-opacity=".9"/><stop offset=".35" stop-color="${C.gold}" stop-opacity=".35"/><stop offset=".7" stop-color="${C.gold}" stop-opacity=".12"/><stop offset="1" stop-color="${C.light}" stop-opacity=".55"/></linearGradient>
@@ -145,7 +145,7 @@ ${label(346, "SERIEN")}
 ${value(346, `Längste ${longest} Wo.`, `<tspan ${sans} font-size="19" font-weight="400" fill="${C.gold}" dx="12">${esc(streakNow)}</tspan>`)}
 ${note(378, `Längste Serie → Farbstärke · laufende Serie → Streifenflossen ${pct(finStrength)}`)}
 
-${label(444, "HEUTE")}
+${label(444, "BAHN")}
 ${value(444, esc(behaviorName))}
 ${note(476, `${esc(behaviorWhy)} · Grundfarbe Gold`)}
 </svg>

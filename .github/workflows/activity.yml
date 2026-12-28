@@ -27,10 +27,22 @@ jobs:
         with:
           node-version: 22
 
-      - uses: yalongwastaken/git-koi@7305e9b1fadee6f43d3b4fa543a25d4cde79856e # v1.0.2
+      - uses: actions/checkout@v4
         with:
-          body: gold
-          output-dir: koi-preview
+          repository: yalongwastaken/git-koi
+          ref: 7305e9b1fadee6f43d3b4fa543a25d4cde79856e # v1.0.2
+          path: .koi-renderer
+          persist-credentials: false
+
+      # Der CLI fehlt ein Schalter für die Schwimmbahn. Nur die Bewegung
+      # festlegen, Größe, Farben und Flossen weiter aus dem Profil berechnen.
+      - name: Renderer mit dauerhafter Kreisbewegung bauen
+        working-directory: .koi-renderer
+        run: |
+          sed -i 's/{Behavior, select_behavior}/Behavior/;s/let behavior = select_behavior(&koi_development);/let behavior = Behavior::Cruise;/' src/main.rs
+          grep -Fq 'let behavior = Behavior::Cruise;' src/main.rs
+          cargo build --locked --release --bin git-koi
+          echo "$PWD/target/release" >> "$GITHUB_PATH"
 
       - name: Sprachen und Rhythmus erzeugen
         env:
@@ -54,6 +66,7 @@ jobs:
           palette="$RUNNER_TEMP/palette.json"
           node .github/scripts/koi-snapshot.mjs "$RUNNER_TEMP/calendar.json" "$palette" "$snapshot"
           caption=$(git-koi render "$snapshot" --output-dir koi --body gold)
+          [[ "$caption" == "cruise for "* ]]
           KOI_CAPTION="$caption" node .github/scripts/koi-legend.mjs "$snapshot" assets/koi-legend.svg "$palette"
 
       - name: Nur bei Änderungen committen
