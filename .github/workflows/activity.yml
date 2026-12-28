@@ -66,4 +66,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add assets/activity.svg assets/languages.svg assets/rhythm.svg assets/koi-legend.svg koi/koi.gif
           git commit -m "chore(profile): Coding-Aktivität aktualisieren"
+          node .github/scripts/pin-charts.mjs
+          git add README.md
+          git commit -m "chore(profile): Diagramme und Koi auf gemeinsamen Stand verlinken"
           git push
