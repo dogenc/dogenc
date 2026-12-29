@@ -37,11 +37,11 @@ Mit **dgkn Code Local** arbeite ich direkt im Terminal mit lokalen Ollama-Modell
 
 ## Coding-Aktivität
 
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/112124d606f717d1c01809e1df85bb879b69e6b5/assets/activity.svg" width="100%" alt="Coding-Aktivität der letzten 12 Monate aus öffentlichen und privaten Repositories – wird automatisch aktualisiert." />
+<img src="https://raw.githubusercontent.com/dogenc/dogenc/71ea7095c22c62f652c31302f4bfb9b240edc101/assets/activity.svg" width="100%" alt="Coding-Aktivität der letzten 12 Monate aus öffentlichen und privaten Repositories – wird automatisch aktualisiert." />
 
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/112124d606f717d1c01809e1df85bb879b69e6b5/assets/rhythm.svg" width="100%" alt="Coding-Rhythmus der letzten 12 Monate: Commits, Pull Requests, Reviews sowie Verteilung nach Tageszeit und Wochentag – inklusive privater Repositories." />
+<img src="https://raw.githubusercontent.com/dogenc/dogenc/71ea7095c22c62f652c31302f4bfb9b240edc101/assets/rhythm.svg" width="100%" alt="Coding-Rhythmus der letzten 12 Monate: Commits, Pull Requests, Reviews sowie Verteilung nach Tageszeit und Wochentag – inklusive privater Repositories." />
 
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/112124d606f717d1c01809e1df85bb879b69e6b5/assets/languages.svg" width="100%" alt="Anteile der Programmiersprachen über alle eigenen öffentlichen und privaten Repositories." />
+<img src="https://raw.githubusercontent.com/dogenc/dogenc/71ea7095c22c62f652c31302f4bfb9b240edc101/assets/languages.svg" width="100%" alt="Anteile der Programmiersprachen über alle eigenen öffentlichen und privaten Repositories." />
 
 <sub>Automatisch alle 3 Stunden aktualisiert · zählt auch private Repositories (nur Summen, keine Namen oder Inhalte).</sub>
 
@@ -52,7 +52,7 @@ Mit **dgkn Code Local** arbeite ich direkt im Terminal mit lokalen Ollama-Modell
 <div align="center">
 
 <img src="./koi/koi.gif" width="256" alt="Mein Code-Koi: ein goldener Pixel-Koi, dessen Farben die Sprachanteile oben zeigen." />
-<img src="https://raw.githubusercontent.com/dogenc/dogenc/112124d606f717d1c01809e1df85bb879b69e6b5/assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und Kreisbewegung – alle drei Stunden aktualisiert." />
+<img src="https://raw.githubusercontent.com/dogenc/dogenc/71ea7095c22c62f652c31302f4bfb9b240edc101/assets/koi-legend.svg" width="520" alt="Legende zum Code-Koi: Wachstumsstufe und Beiträge, Farben nach Programmiersprachen, Wochen-Serien und Kreisbewegung – alle drei Stunden aktualisiert." />
 
 <sub>Der Koi schwimmt dauerhaft im Kreis. Er verwendet dieselben Daten wie die Grafiken oben, inklusive privater Projekte. Seine Größe zeigt die Beiträge der letzten zwölf Monate, seine Farben die Sprachanteile nach Codegröße. Die Flossen zeigen Serien in Wochen, die Heatmap zählt Tage.<br />Alle drei Stunden neu gezeichnet mit <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>.</sub>
 
